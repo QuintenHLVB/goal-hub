@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-retJVbqdBqanP5Hmk/S1HnZpo2MKsx//+wv6eTPqOFc='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; connect-src 'self' https://api.github.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-v7th9by4rZ+C/UsvvZF4YMll9TJ2bRe2MNdNSHdBCFE='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; connect-src 'self' https://api.github.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0C0C20"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Goal Hub">
 <title>Goal Hub</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png">
@@ -611,6 +611,7 @@ function settingsDialog() {
   dialog('Settings', `<section><h3>Sync</h3><p>${cfg.mode === 'sample' ? 'This is sample data. Nothing is saved.' : g ? `Connected to ${esc(cfg.owner)} on GitHub as ${esc(cfg.name)}. ${cfg.synced.includes('me') ? 'Personal and shared areas both sync.' : cfg.stores.includes('me') ? 'Shared areas sync. Your personal areas stay on this device.' : 'You see the shared areas.'}` : 'Your hub lives on this device only.'}</p>${syncMsg && g ? `<p class="err">${esc(syncMsg)}</p>` : ''}
     <div class="row">${cfg.mode === 'sample' ? '<button class="btn solid" data-act="leaveSample">Set up my hub</button>' : g ? '<button class="btn" data-act="syncNow">Sync now</button><button class="btn" data-act="connect">Replace key</button>' : '<button class="btn solid" data-act="connect">Connect to GitHub</button>'}</div></section>
     ${g ? `<section><h3>Calendar</h3>${cfg.stores.some(s => cal[s]) ? '<p>Connected. GitHub refreshes it about once an hour.</p>' : `<p>To see your calendar here, copy its private link into GitHub once:</p><ol class="steps"><li>On a computer, open Google Calendar settings and choose your calendar on the left.</li><li>Under "Integrate calendar", copy "Secret address in iCal format".</li><li>Open the page below, name the secret <b>CALENDAR_URLS</b>, paste the link as its value, and save.</li></ol><a class="btn" ${newTab} href="https://github.com/${encodeURIComponent(cfg.owner)}/${REPO.us}/settings/secrets/actions/new">Open the GitHub page</a><p class="hint">That link opens your calendar to anyone who has it, so paste it only there.</p>`}</section>` : ''}
+    ${cfg.mode === 'sample' ? '' : `<section><h3>Your name</h3><form class="row" data-form="rename"><label class="grow">First name on this device<input name="name" value="${esc(cfg.name)}" required maxlength="40" autocomplete="off"></label><button class="btn">Save name</button></form></section>`}
     <section><h3>Areas</h3><ul class="arealist">${areas().map((a, i, l) => `<li style="--c:${col(a.color)}"><i></i><span>${esc(a.name)}</span><small>${where(a.id) === 'me' ? 'Only me' : 'Shared'}</small><button class="btn" data-act="upArea" data-id="${esc(a.id)}" ${i ? '' : 'disabled'} aria-label="Move ${esc(a.name)} up">Up</button><button class="btn" data-act="editArea" data-id="${esc(a.id)}">Edit</button></li>`).join('')}</ul><button class="btn" data-act="editArea">Add an area</button></section>
     ${cfg.mode === 'sample' ? '' : `<section><h3>This device</h3><div class="row"><button class="btn" data-act="backup">Download a backup</button><button class="btn warn" data-act="askLeave">Sign out of this device</button></div></section>`}`);
 }
@@ -718,6 +719,11 @@ const submit = {
     if (!cfg.mode) cfg.mode = 'local';
     seed(f.partner.value.trim(), f.child.value.trim()); saveCfg(); closeDlg(); ui.view = 'today'; render(); queueSync(0);
     if (cfg.mode === 'local' && !ls.get('cfg')) toast('This browser is blocking storage, so entries will not be kept.');
+  },
+  rename(f) {
+    const old = slug(cfg.name), mine = reviews().filter(r => slug(r.by) === old); cfg.name = f.name.value.trim(); saveCfg();
+    if (slug(cfg.name) !== old) mine.forEach(r => { const s = where(r.id); put({ ...r, id: revId(r.week), by: cfg.name }, s); tomb(s, r.id); });
+    ui.draft = null; closeDlg(); render(); toast('Name saved');
   },
   async connect(f) {
     const err = $('.err', f), btn = $('.solid', f); err.textContent = ''; btn.disabled = true; btn.textContent = 'Checking';
