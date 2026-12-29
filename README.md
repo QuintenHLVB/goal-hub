@@ -1,6 +1,6 @@
 # Goal Hub
 
-A private hub for goals, habits, date nights, money, and weekly reviews.
+A private hub for goals, habits, date nights, trips, money, and weekly reviews.
 
 This public repository holds the page only. It contains no personal information.
 Your entries live in two **private** repositories that only your access keys can open:
@@ -9,7 +9,7 @@ Your entries live in two **private** repositories that only your access keys can
 | --- | --- | --- |
 | `goal-hub` | Public | The page (these files) |
 | `goal-hub-private` | Private | Professional and Self goals, your habits, your private reviews |
-| `goal-hub-shared` | Private | Relationship, Dad, and Money goals that you both edit |
+| `goal-hub-shared` | Private | Relationship, Dad, and Money goals and trips that you both edit, plus a copy of your shared calendar's event titles and times |
 
 ## Set up (about 10 minutes, once)
 
@@ -35,6 +35,16 @@ Your partner does not need a GitHub account, and that key cannot open your perso
 ### 5. Connect each device
 On a phone, open the hub and add it to the home screen **first**, then open it from there.
 Choose **Connect to GitHub**, then enter your first name, the GitHub username that owns the repositories, and the key.
+
+### 6. Connect your calendar
+`goal-hub-shared` contains a small job that copies event titles and times (nothing else) from Google Calendar about once an hour.
+1. On a computer, open Google Calendar settings and choose your calendar on the left.
+2. Under **Integrate calendar**, copy **Secret address in iCal format**. If you don't see it, the calendar's owner needs to copy it.
+3. In `goal-hub-shared`, open **Settings**, **Secrets and variables**, **Actions**, then **New repository secret**.
+4. Name it `CALENDAR_URLS` and paste the address as the value. For more than one calendar, put each address on its own line. Everyone with a key to this repository can see those events in the hub.
+5. Open the **Actions** tab, choose **Calendar**, then **Run workflow** to load it right away.
+
+To put a trip on your calendar, open it in the hub and choose **Add to Google Calendar**.
 
 ## Good to know
 - Treat a key like a password. If a phone is lost, delete its key on GitHub and that device stops syncing. Entries already saved on it stay there.

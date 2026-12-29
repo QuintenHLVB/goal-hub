@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Ma6WoWrHzmjLz04aX+UmtV5uoGfUSV7f2nGBnbPY2tI='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; connect-src 'self' https://api.github.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-retJVbqdBqanP5Hmk/S1HnZpo2MKsx//+wv6eTPqOFc='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; connect-src 'self' https://api.github.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0C0C20"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Goal Hub">
 <title>Goal Hub</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png">
@@ -24,7 +24,7 @@ button,input,select,textarea{font:inherit;color:inherit}button{background:none;b
 /* top */
 .top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:1rem clamp(1rem,4vw,3.5rem);gap:1rem}
 .brand{font:700 1.5rem var(--display);font-stretch:78%;justify-self:start;min-height:44px}
-.top nav{display:flex;gap:.3rem}.top nav button{display:flex;align-items:center;gap:.5rem;padding:.55rem .95rem;border-radius:99px;color:var(--dim);min-height:44px}.top nav button:hover{color:var(--ink)}.top nav [aria-current]{color:var(--ink);background:rgba(200,190,255,.13)}
+.top nav{display:flex;gap:.3rem}.top nav button{display:flex;align-items:center;gap:.5rem;padding:.55rem .8rem;border-radius:99px;color:var(--dim);min-height:44px}.top nav button:hover{color:var(--ink)}.top nav [aria-current]{color:var(--ink);background:rgba(200,190,255,.13)}
 .tools{justify-self:end;display:flex;align-items:center;gap:.3rem}.gear{width:44px;height:44px;display:grid;place-items:center;color:var(--dim)}.gear:hover{color:var(--ink)}
 .sync{display:flex;align-items:center;gap:.5rem;font-size:.9rem;color:var(--dim);min-height:44px;white-space:nowrap}.sync i{width:8px;height:8px;border-radius:50%;background:var(--faint)}.y-saved i{background:#8BE0A4}.y-saving i{background:#FFC857}.y-key i,.y-error i{background:#FF7A66}
 main{padding:0 clamp(1rem,4vw,3.5rem) 5rem;max-width:1360px;margin:auto}
@@ -75,6 +75,13 @@ dialog{width:min(620px,100vw - 1.5rem);max-height:calc(100dvh - 2rem);overflow:a
 /* together */
 .draw{display:flex;justify-content:space-between;align-items:center;gap:1.2rem;flex-wrap:wrap;padding:1.8rem;margin:.4rem 0 2.4rem;border-radius:18px;background:linear-gradient(100deg,color-mix(in srgb,var(--c) 30%,#1B1735),color-mix(in srgb,var(--c) 8%,#1B1735))}.draw p{font:600 clamp(1.4rem,3vw,2.1rem)/1.15 var(--display);font-stretch:85%;flex:1 1 300px;text-wrap:balance}
 .mems button{width:100%;padding:.8rem 0 .8rem 1.1rem;border-left:2px solid var(--c);margin-bottom:.8rem}.mems small{color:var(--faint)}.mems span{display:block;font-size:1.1rem;font-weight:550}.mems p{color:var(--dim);white-space:pre-wrap}.ideas li{border-bottom:1px solid var(--line)}.ideas button{width:100%;min-height:48px;padding:.5rem 0;color:var(--dim)}.ideas button:hover{color:var(--ink)}.ideas+form{margin-top:1rem}
+/* trips */
+a.btn{display:inline-flex;align-items:center;color:inherit;text-decoration:none}.trips li{border-bottom:1px solid var(--line)}.trip{display:grid;grid-template-columns:1fr auto;gap:.4rem 1.2rem;width:100%;padding:1.4rem 0;align-items:baseline}.tt{font:600 clamp(1.5rem,3.2vw,2.3rem)/1.1 var(--display);font-stretch:84%;overflow-wrap:anywhere}.trip:hover .tt{color:var(--c)}.trip strong{font:600 1.2rem var(--display);color:var(--c)}.trip .gs,.trip em{grid-column:1/-1}.trip em{font-style:normal;color:#FFC857;font-size:.92rem}.trips.small .tt{font-size:1.25rem}.trips.small .trip{padding:.8rem 0}.trips+.cols{margin-top:2.4rem;border:0}
+.back{min-height:44px;color:var(--dim)}.triphead{display:grid;grid-template-columns:1fr auto;gap:1rem 2rem;align-items:end;padding:.6rem 0 2rem}.triphead .lead{max-width:none;margin-top:.5rem}.away{font:600 clamp(1.4rem,3vw,2.2rem) var(--display);font-stretch:80%;color:var(--c)}.triphead .row{grid-column:1/-1}.triphead+.why{margin:-.6rem 0 1.8rem}
+.cols form.row{margin-top:.8rem}.cash b{font:650 2rem var(--display);font-stretch:85%}.cash{color:var(--dim);margin-bottom:.5rem}.cash+.bar{margin-bottom:.5rem}.two-up{margin-top:2.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.books{margin-bottom:1rem}.books button{display:grid;grid-template-columns:1fr auto;width:100%;padding:.7rem 0;gap:0 1rem;border-bottom:1px solid var(--line)}.books span{overflow-wrap:anywhere}.books small{grid-row:2;color:var(--faint);font-size:.9rem}.books strong{grid-row:1/3;grid-column:2;align-self:center}
+.daylist{list-style:none;margin:0;padding:0}.daylist>li{padding:.7rem 0 .5rem 1.1rem;border-left:2px solid var(--c)}.daylist ul li,.daylist~ul li{display:flex;align-items:center;justify-content:space-between;color:var(--dim)}.daylist b{color:var(--ink)}
+.soon button{min-height:40px}.soon b{color:var(--c)}.steps{margin:0;padding-left:1.2rem;color:var(--dim);display:grid;gap:.4rem}
 /* review */
 .revgrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(240px,1fr);gap:3rem 4.5rem}.review{display:grid;gap:1.8rem;justify-items:start}.review>label:not(.check),.review fieldset{width:100%}.q{font-size:1.45rem;color:var(--ink)}.review small{font-size:.95rem;color:var(--faint)}.review fieldset{gap:.6rem}.check{display:flex;align-items:center;gap:.6rem;min-height:44px}.check input{width:20px;height:20px;accent-color:#8C9BFF}.past{border-bottom:1px solid var(--line)}.past h3{margin-top:.7rem}.past p{color:var(--dim);white-space:pre-wrap;overflow-wrap:anywhere}.past[open]{padding-bottom:1rem}
 /* welcome, toast, flare */
@@ -84,10 +91,10 @@ dialog{width:min(620px,100vw - 1.5rem);max-height:calc(100dvh - 2rem);overflow:a
 @keyframes fl{0%,100%{opacity:0}12%,80%{opacity:1}}@keyframes dr{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
 @media(max-width:1000px){.hrow{grid-template-columns:1fr auto}.hh>span:nth-child(n+3){display:none}}
 @media(max-width:820px){
- .top{grid-template-columns:1fr auto;padding-block:.5rem}.top nav{position:fixed;z-index:10;left:0;right:0;bottom:0;justify-content:space-around;gap:0;background:#14122Bf5;border-top:1px solid var(--line);padding:.3rem .3rem calc(.3rem + env(safe-area-inset-bottom))}.top nav button{flex:1;flex-direction:column;gap:.15rem;font-size:.78rem;padding:.4rem .1rem;border-radius:12px}
+ .top{grid-template-columns:1fr auto;padding-block:.5rem}.top nav{position:fixed;z-index:10;left:0;right:0;bottom:0;justify-content:space-around;gap:0;background:#14122Bf5;border-top:1px solid var(--line);padding:.3rem .3rem calc(.3rem + env(safe-area-inset-bottom))}.top nav button{flex:1;flex-direction:column;gap:.15rem;font-size:.74rem;padding:.4rem 0;border-radius:12px}
  main{padding-bottom:8rem}.hero{grid-template-columns:minmax(0,1fr);gap:1rem;padding-top:.4rem}.say{display:contents}.say h1{order:0}.say .lead{order:1}.dial{order:2;max-width:480px}.legend{order:3;margin:0}.say .hint{order:4}.months text{font-size:20px}.small{font-size:20px}
  .revgrid{grid-template-columns:minmax(0,1fr)}#toast{bottom:6.2rem;width:max-content}}
-@media(max-width:640px){.hrow{grid-template-columns:1fr auto;gap:.6rem 1rem}.hh>span:first-child{display:none}.days{grid-column:1/-1;grid-template-columns:repeat(7,1fr)}.dot{width:100%}.hname{grid-column:1/-1}.weeks{grid-column:1}.three{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}.arealist small{display:none}dialog{padding:1rem 1.1rem 1.2rem}}
+@media(max-width:640px){.triphead{grid-template-columns:minmax(0,1fr)}.hrow{grid-template-columns:1fr auto;gap:.6rem 1rem}.hh>span:first-child{display:none}.days{grid-column:1/-1;grid-template-columns:repeat(7,1fr)}.dot{width:100%}.hname{grid-column:1/-1}.weeks{grid-column:1}.three{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}.arealist small{display:none}dialog{padding:1rem 1.1rem 1.2rem}}
 @media(prefers-reduced-motion:reduce){*,*::before{transition-duration:.01ms!important;animation-duration:.01ms!important}#flare.on{animation:none}}
 </style></head><body><div class="sky"></div><div id="app"></div><dialog id="dlg"></dialog><div id="toast" role="status"></div><div id="flare" aria-hidden="true"></div>
 <script>
@@ -118,6 +125,7 @@ const ICON = {
   goals: '<path d="M5 21V4M5 4h12l-3 4 3 4H5"/>',
   habits: '<path d="M4 12.5l5 5L20 6.5"/>',
   together: '<path d="M12 20S4 15 4 9.2A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 8 2.2C20 15 12 20 12 20z"/>',
+  trips: '<path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16"/>',
   review: '<path d="M5 4h11l3 3v13H5zM9 11h6M9 15h6"/>',
   gear: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',
 };
@@ -138,7 +146,7 @@ const REPO = { me: 'goal-hub-private', us: 'goal-hub-shared' };
 const FILE = 'hub.json';
 const store = { me: new Map(), us: new Map() };
 let cfg = { mode: null, name: '', owner: '', token: '', stores: ['me', 'us'], synced: [] };
-const ui = { view: 'today', area: '', open: '', season: 0, rweek: '', draft: null, kind: '', drawn: '', prev: {} };
+const ui = { view: 'today', area: '', open: '', season: 0, rweek: '', draft: null, kind: '', drawn: '', trip: '', tday: '', prev: {} };
 
 const ls = {
   get(k) { try { return JSON.parse(localStorage.getItem('goalhub.' + k)); } catch { return null; } },
@@ -234,6 +242,13 @@ function loadSample() {
   });
   put({ id: uid(), t: 'moment', area: 'area-love', title: 'Dinner at the little Italian place', state: 'planned', date: addDays(today(), 3) });
   put({ id: uid(), t: 'moment', area: 'area-child', title: 'Built a birdhouse', state: 'memory', date: back(9), note: 'She painted the roof purple and insisted on a tiny doormat.' });
+  const tr = put({ id: 'sample-trip', t: 'trip', title: 'Lake cabin weekend', place: 'Lake Martin', kind: 'family', start: addDays(today(), 24), end: addDays(today(), 27), budget: 1200, note: 'Slow mornings. No schedule before ten.' }, 'us');
+  const ti = (k, title, o) => put({ id: uid(), t: 'titem', trip: tr.id, k, title, made: Date.now() + Math.random(), ...o }, 'us');
+  ti('todo', 'Book the cabin', { done: true }); ti('todo', 'Request the time off', { done: true }); ti('todo', 'Plan snacks for the drive'); ti('pack', 'Art supplies', { done: true }); ti('pack', 'Swimsuits'); ti('pack', 'Chargers');
+  ti('book', 'Cabin, three nights', { type: 'Stay', cost: 640, conf: 'LK4821' }); ti('book', 'Kayak rental', { type: 'Activity', cost: 90 });
+  ti('day', 'Drive up after school', { day: tr.start, time: '15:30' }); ti('day', 'Pancakes', { day: addDays(tr.start, 1), time: '09:00' }); ti('day', 'Kayaks', { day: addDays(tr.start, 1), time: '13:00' });
+  put({ id: 'sample-trip2', t: 'trip', title: 'Santa Fe for our anniversary', kind: 'couple', start: '', end: '', place: 'New Mexico' }, 'us');
+  cal = { me: null, at: Date.now(), us: [{ t: 'Dentist', s: addDays(today(), 1) + 'T09:30', e: addDays(today(), 1) + 'T10:15' }, { t: 'Soccer sign-ups close', s: addDays(tr.start, 1), e: addDays(tr.start, 1) }] };
   put({ id: `rev:${weekOf(back(7))}:friend`, t: 'review', week: weekOf(back(7)), by: 'Friend', soul: 'Tired but hopeful. The quiet mornings are helping.', wins: 'Finished the pilot. Everyone came back for week two.', stuck: 'Running. Two missed long runs.', moves: [{ x: 'Long run Saturday morning', d: false }, { x: 'Book the fall weekend', d: true }] }, 'me');
 }
 
@@ -342,6 +357,7 @@ async function sync() {
   running = true;
   try {
     for (const s of cfg.synced) await syncStore(s);
+    await loadCalendar();
     setSync('saved');
   } catch (e) {
     if (e.status === 401) setSync('key', 'GitHub no longer accepts this key. It may have expired. Open Settings to paste a new one.');
@@ -369,7 +385,7 @@ function softRender() {
 }
 
 /* ---------- views ---------- */
-const NAV = [['today', 'Today'], ['goals', 'Goals'], ['habits', 'Habits'], ['together', 'Together'], ['review', 'Review']];
+const NAV = [['today', 'Today'], ['goals', 'Goals'], ['habits', 'Habits'], ['together', 'Together'], ['trips', 'Trips'], ['review', 'Review']];
 
 function render() {
   const focus = document.activeElement?.closest?.('[data-act]');
@@ -381,7 +397,7 @@ function render() {
       <nav aria-label="Main">${NAV.map(([id, n]) => `<button data-act="go" data-id="${id}" ${ui.view === id ? 'aria-current="page"' : ''}>${icon(id)}<span>${n}</span></button>`).join('')}</nav>
       <div class="tools">${syncPill()}<button class="gear" data-act="settings" data-k="gear" aria-label="Settings">${icon('gear')}</button></div>
     </header>
-    <main id="main" tabindex="-1">${cfg.mode === 'sample' ? `<p class="note">You are looking at sample data. Nothing here is saved. <button class="link" data-act="leaveSample">Set up my hub</button></p>` : ''}${{ today: viewToday, goals: viewGoals, habits: viewHabits, together: viewTogether, review: viewReview }[ui.view]()}</main>`;
+    <main id="main" tabindex="-1">${cfg.mode === 'sample' ? `<p class="note">You are looking at sample data. Nothing here is saved. <button class="link" data-act="leaveSample">Set up my hub</button></p>` : ''}${{ today: viewToday, goals: viewGoals, habits: viewHabits, together: viewTogether, trips: viewTrips, review: viewReview }[ui.view]()}</main>`;
   animate();
   if (key) $(key)?.focus({ preventScroll: true });
 }
@@ -440,7 +456,9 @@ function viewToday() {
   const as = areas(), hs = habits();
   const next = seasonGoals().filter(g => !['done', 'paused'].includes(statusOf(g))).map(g => ({ g, s: statusOf(g), step: (g.steps || []).find(x => !x.done) }))
     .sort((a, b) => ['behind', 'slip', 'on', 'fresh'].indexOf(a.s) - ['behind', 'slip', 'on', 'fresh'].indexOf(b.s) || (goalDue(a.g) < goalDue(b.g) ? -1 : 1)).slice(0, 5);
-  const plans = all('moment').filter(m => m.state === 'planned' && m.date >= t && find(m.area)).sort((a, b) => a.date < b.date ? -1 : 1).slice(0, 3);
+  const plans = [...all('moment').filter(m => m.state === 'planned' && m.date >= t && find(m.area)).map(m => ({ date: m.date, title: m.title, c: col(find(m.area).color), go: `data-act="kindOf" data-id="${esc(m.area)}"` })),
+    ...upcoming().map(x => ({ date: x.start, title: x.title, c: tripCol(x), go: `data-act="trip" data-id="${esc(x.id)}"` }))].sort((a, b) => a.date < b.date ? -1 : 1).slice(0, 4);
+  const soon = evOn(t, addDays(t, 6)).filter(e => e.s.length < 16 || e.e >= `${t}T${pad(h)}:${pad(new Date().getMinutes())}`).slice(0, 6);
   const rev = latestMine(), reviewed = find(revId(w));
   return `<section class="hero">
     <div class="say"><h1>${hello}${cfg.name && cfg.mode !== 'sample' ? ', ' + esc(cfg.name) : ''}</h1><p class="lead">${headline()}</p>
@@ -451,7 +469,8 @@ function viewToday() {
     <div><h2>Today's habits</h2>${hs.length ? `<ul class="ticklist">${hs.map(x => { const on = checked(x, t), a = find(x.area); return `<li style="--c:${col(a?.color)}"><button class="tick" data-act="check" data-id="${esc(x.id)}" data-k="${t}" aria-pressed="${on}"><i></i><span>${esc(x.title)}</span><em>${weekCount(x, w)} of ${x.goal} this week</em></button></li>`; }).join('')}</ul>` : `<p class="empty">Small things you repeat go here. <button class="link" data-act="editHabit">Add a habit</button></p>`}</div>
     <div><h2>Next moves</h2>${next.length ? `<ul class="moves">${next.map(({ g, s, step }) => `<li style="--c:${col(find(g.area)?.color)}"><button data-act="openGoal" data-id="${esc(g.id)}"><span>${esc(step ? step.title : g.title)}</span><small>${step ? esc(g.title) : g.measure === 'steps' ? 'Add a first step' : `${pct(progress(g))}% there`}</small>${badge(s)}</button></li>`).join('')}</ul>` : `<p class="empty">Your most urgent step for each goal shows up here. <button class="link" data-act="editGoal">Add a goal</button></p>`}</div>
     <div>${rev ? `<h2>This week's focus</h2><ul class="ticklist">${rev.moves.map((m, i) => `<li><button class="tick" data-act="move" data-id="${esc(rev.id)}" data-k="${i}" aria-pressed="${!!m.d}"><i></i><span>${esc(m.x)}</span></button></li>`).join('')}</ul>` : ''}
-      ${plans.length ? `<h2>Coming up</h2><ul class="plain">${plans.map(m => `<li style="--c:${col(find(m.area)?.color)}"><b>${esc(fmtDay(m.date, { weekday: 'short', month: 'short', day: 'numeric' }))}</b> ${esc(m.title)}</li>`).join('')}</ul>` : ''}
+      ${plans.length ? `<h2>Coming up</h2><ul class="plain soon">${plans.map(m => `<li style="--c:${m.c}"><button ${m.go}><b>${esc(fmtDay(m.date, { weekday: 'short', month: 'short', day: 'numeric' }))}</b> ${esc(m.title)}</button></li>`).join('')}</ul>` : ''}
+      ${soon.length ? `<h2>This week's calendar</h2><ul class="plain">${soon.map(e => `<li><b>${esc(evWhen(e))}</b> ${esc(e.t)}</li>`).join('')}</ul>` : ''}
       ${reviewed ? '' : `<h2>Weekly review</h2><p class="empty">Ten quiet minutes to look back and choose next week's focus. <button class="link" data-act="go" data-id="review">Start this week's review</button></p>`}</div>
   </section>`;
 }
@@ -539,7 +558,7 @@ function viewReview() {
 }
 
 function viewWelcome() {
-  return `<main id="main" class="welcome"><h1>One place for the life you are building</h1><p class="lead">Goals, habits, date nights, money, and a weekly look back. Kept in your own private GitHub storage and synced to every device you use.</p>
+  return `<main id="main" class="welcome"><h1>One place for the life you are building</h1><p class="lead">Goals, habits, date nights, trips, money, and a weekly look back. Kept in your own private GitHub storage and synced to every device you use.</p>
   <div class="row"><button class="btn solid" data-act="connect">Connect to GitHub</button><button class="btn" data-act="startLocal">Start on this device</button><button class="btn" data-act="sample">Look at a sample</button></div>
   <p class="hint">You can start on this device now and connect later. Everything you enter carries over.</p></main>`;
 }
@@ -591,6 +610,7 @@ function settingsDialog() {
   const g = cfg.mode === 'github';
   dialog('Settings', `<section><h3>Sync</h3><p>${cfg.mode === 'sample' ? 'This is sample data. Nothing is saved.' : g ? `Connected to ${esc(cfg.owner)} on GitHub as ${esc(cfg.name)}. ${cfg.synced.includes('me') ? 'Personal and shared areas both sync.' : cfg.stores.includes('me') ? 'Shared areas sync. Your personal areas stay on this device.' : 'You see the shared areas.'}` : 'Your hub lives on this device only.'}</p>${syncMsg && g ? `<p class="err">${esc(syncMsg)}</p>` : ''}
     <div class="row">${cfg.mode === 'sample' ? '<button class="btn solid" data-act="leaveSample">Set up my hub</button>' : g ? '<button class="btn" data-act="syncNow">Sync now</button><button class="btn" data-act="connect">Replace key</button>' : '<button class="btn solid" data-act="connect">Connect to GitHub</button>'}</div></section>
+    ${g ? `<section><h3>Calendar</h3>${cfg.stores.some(s => cal[s]) ? '<p>Connected. GitHub refreshes it about once an hour.</p>' : `<p>To see your calendar here, copy its private link into GitHub once:</p><ol class="steps"><li>On a computer, open Google Calendar settings and choose your calendar on the left.</li><li>Under "Integrate calendar", copy "Secret address in iCal format".</li><li>Open the page below, name the secret <b>CALENDAR_URLS</b>, paste the link as its value, and save.</li></ol><a class="btn" ${newTab} href="https://github.com/${encodeURIComponent(cfg.owner)}/${REPO.us}/settings/secrets/actions/new">Open the GitHub page</a><p class="hint">That link opens your calendar to anyone who has it, so paste it only there.</p>`}</section>` : ''}
     <section><h3>Areas</h3><ul class="arealist">${areas().map((a, i, l) => `<li style="--c:${col(a.color)}"><i></i><span>${esc(a.name)}</span><small>${where(a.id) === 'me' ? 'Only me' : 'Shared'}</small><button class="btn" data-act="upArea" data-id="${esc(a.id)}" ${i ? '' : 'disabled'} aria-label="Move ${esc(a.name)} up">Up</button><button class="btn" data-act="editArea" data-id="${esc(a.id)}">Edit</button></li>`).join('')}</ul><button class="btn" data-act="editArea">Add an area</button></section>
     ${cfg.mode === 'sample' ? '' : `<section><h3>This device</h3><div class="row"><button class="btn" data-act="backup">Download a backup</button><button class="btn warn" data-act="askLeave">Sign out of this device</button></div></section>`}`);
 }
@@ -622,7 +642,7 @@ function updateGoal(g, change) {
 
 /* ---------- actions ---------- */
 const act = {
-  go: id => { ui.view = id; if (id === 'goals') ui.area = ''; render(); scrollTo(0, 0); history.replaceState(null, '', '#' + id); },
+  go: id => { ui.view = id; if (id === 'goals') ui.area = ''; ui.trip = ''; render(); scrollTo(0, 0); history.replaceState(null, '', '#' + id); },
   area: id => { ui.area = id; ui.view = 'goals'; ui.open = ''; render(); history.replaceState(null, '', '#goals'); if (id) scrollTo(0, 0); },
   openGoal: id => { ui.area = ''; ui.view = 'goals'; ui.open = id; render(); document.getElementById('g-' + id)?.scrollIntoView({ block: 'center' }); },
   toggle: id => { ui.open = ui.open === id ? '' : id; render(); },
@@ -637,6 +657,7 @@ const act = {
   didIt: id => momentDialog(id, '', { state: 'memory', date: find(id).date > today() ? today() : find(id).date }),
   planIdea: id => momentDialog(id, '', { state: 'planned', date: addDays(weekOf(today()), D(today()).getDay() > 5 ? 13 : 6) }),
   drawIdea: id => { const l = all('moment').filter(m => m.area === id && m.state === 'idea' && m.id !== ui.drawn); if (l.length) ui.drawn = l[Math.floor(Math.random() * l.length)].id; render(); },
+  kindOf: id => { ui.kind = id; act.go('together'); },
   kind: id => { ui.kind = id; ui.drawn = ''; render(); },
   rweek: id => { ui.rweek = id; ui.draft = null; render(); },
   settings: settingsDialog, connect: connectDialog, close: closeDlg, editArea: id => areaDialog(id),
@@ -646,13 +667,13 @@ const act = {
     if (n) { $('#dlg .err').textContent = `This area still has ${n} ${n === 1 ? 'goal or habit' : 'goals and habits'}. Move or delete ${n === 1 ? 'it' : 'them'} first.`; return; }
     closeDlg(); removeWithUndo(id, 'Area');
   },
-  syncNow: () => { closeDlg(); queueSync(0); },
+  syncNow: () => { cal.at = 0; closeDlg(); queueSync(0); },
   sample: () => { loadSample(); ui.view = 'today'; render(); },
-  leaveSample: () => { closeDlg(); store.me.clear(); store.us.clear(); cfg = { mode: null, name: '', owner: '', token: '', stores: ['me', 'us'], synced: [] }; ui.prev = {}; ui.season = 0; ui.draft = null; render(); },
+  leaveSample: () => { closeDlg(); cal = { me: null, us: null, at: 0 }; ui.trip = ''; store.me.clear(); store.us.clear(); cfg = { mode: null, name: '', owner: '', token: '', stores: ['me', 'us'], synced: [] }; ui.prev = {}; ui.season = 0; ui.draft = null; render(); },
   startLocal: namesDialog,
   backup: () => { const o = {}; cfg.stores.forEach(s => { o[s] = JSON.parse(serialize(store[s])); }); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(o, null, 1)], { type: 'application/json' })); a.download = `goal-hub-backup-${today()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); },
   askLeave: () => dialog('Sign out of this device?', `<p>${cfg.mode === 'github' && syncState === 'saved' && cfg.stores.every(s => cfg.synced.includes(s)) ? 'Everything is saved on GitHub. This removes your key and the copy on this device.' : 'Some of your entries exist only on this device. Signing out erases them for good. Download a backup first if you want to keep them.'}</p><div class="row end"><button class="btn" data-act="close">Cancel</button><button class="btn warn" data-act="leave">Sign out</button></div>`),
-  leave: () => { clearTimeout(timer); ['cfg', 'me', 'us'].forEach(ls.del); act.leaveSample(); },
+  leave: () => { clearTimeout(timer); ['cfg', 'me', 'us', 'cal'].forEach(ls.del); act.leaveSample(); },
 };
 
 const submit = {
@@ -719,6 +740,117 @@ const submit = {
   },
 };
 
+
+/* ---------- calendar: a read-only copy of event titles and times, refreshed hourly by GitHub ---------- */
+let cal = { me: null, us: null, at: 0 };
+const events = () => { const seen = new Set(); return cfg.stores.flatMap(s => cal[s] || []).filter(e => { const k = e.t + e.s + e.e; return seen.has(k) ? false : seen.add(k); }); };
+const evOn = (a, b) => events().filter(e => e.s.slice(0, 10) <= b && e.e.slice(0, 10) >= a).sort((x, y) => x.s < y.s ? -1 : 1);
+async function loadCalendar() {
+  if (cfg.mode !== 'github' || Date.now() - cal.at < 3e5) return;
+  const c = cfg, next = { me: null, us: null, at: Date.now() };
+  for (const s of cfg.synced) {
+    try {
+      const f = await gh(`${REPO[s]}/contents/calendar.json`, {}, c);
+      const d = JSON.parse(b64dec(f.content || (await gh(`${REPO[s]}/git/blobs/${f.sha}`, {}, c)).content));
+      next[s] = d.events.filter(e => typeof e.t === 'string' && /^\d{4}-\d\d-\d\d/.test(e.s) && /^\d{4}-\d\d-\d\d/.test(e.e));
+    } catch (e) { if (e.status !== 404) next[s] = cal[s]; }
+  }
+  if (cfg !== c) return;
+  if (JSON.stringify([next.me, next.us]) !== JSON.stringify([cal.me, cal.us])) pendingRender = true;
+  cal = next; ls.set('cal', cal);
+}
+const clock = s => { if (s.length < 16) return ''; const [h, m] = s.slice(11, 16).split(':').map(Number); return `${h % 12 || 12}${m ? ':' + pad(m) : ''} ${h < 12 ? 'am' : 'pm'}`; };
+const evWhen = e => { const a = e.s.slice(0, 10), b = e.e.slice(0, 10), o = { weekday: 'short', month: 'short', day: 'numeric' }; return e.s.length > 10 ? `${fmtDay(a, o)}, ${clock(e.s)}` : a === b ? fmtDay(a, o) : `${fmtDay(a)} to ${fmtDay(b)}`; };
+const calLink = (title, start, end, place) => 'https://calendar.google.com/calendar/render?' + new URLSearchParams({ action: 'TEMPLATE', text: title, dates: `${start.replace(/-/g, '')}/${addDays(end, 1).replace(/-/g, '')}`, ...(place ? { location: place } : {}) });
+const newTab = 'target="_blank" rel="noopener noreferrer"';
+
+/* ---------- trips ---------- */
+const KIND = { couple: ['Just the two of us', 'rose'], family: ['Family', 'peri'], solo: ['Just me', 'cyan'], group: ['With friends', 'amber'] };
+const STARTER = {
+  todo: { any: ['Agree on a budget', 'Request the time off', 'Book travel', 'Book the stay', 'Check IDs and expiration dates', 'Hold the mail and set the thermostat'], couple: ['Line up childcare', 'Choose one special dinner'], family: ['Let everyone pick one thing to do', 'Plan snacks and activities for the ride'], solo: [], group: ['Agree on how to split costs'] },
+  pack: { any: ['Medications', 'Chargers', 'IDs and cards', 'Toiletries', 'Outfits for each day', 'Comfortable shoes'], couple: ['One dressy outfit each', 'A book each'], family: ['Art supplies', 'Favorite stuffed animal', 'Extra set of clothes', 'Swimsuits', 'Snacks'], solo: ['A book'], group: [] },
+};
+const BOOK = ['Flight', 'Stay', 'Car', 'Activity', 'Food', 'Other'];
+const items = (id, k) => all('titem').filter(i => i.trip === id && (!k || i.k === k)).sort((a, b) => (a.made || 0) - (b.made || 0));
+const tripCost = id => items(id, 'book').reduce((n, i) => n + (i.cost || 0), 0);
+const trips = () => all('trip').sort((a, b) => (a.start || '9') < (b.start || '9') ? -1 : 1);
+const upcoming = () => trips().filter(t => t.start && t.end >= today());
+const tripWhen = t => !t.start ? 'No dates yet' : t.start === t.end ? fmtDay(t.start, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }) : `${fmtDay(t.start, { weekday: 'short', month: 'short', day: 'numeric' })} to ${fmtDay(t.end, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' })}`;
+const tripAway = t => { const n = daysBetween(today(), t.start); return n > 0 ? `${plural(n, 'day')} away` : t.end >= today() ? 'Happening now' : ''; };
+const tripCol = t => col((KIND[t.kind] || KIND.family)[1]);
+/* the trip's own calendar entry is not a conflict */
+const conflicts = t => t.start ? evOn(t.start, t.end).filter(e => e.t.trim().toLowerCase() !== t.title.trim().toLowerCase()) : [];
+
+function viewTrips() {
+  const t = find(ui.trip); if (t?.t === 'trip') return viewTrip(t);
+  const up = upcoming(), some = trips().filter(x => !x.start), past = trips().filter(x => x.start && x.end < today()).reverse();
+  const row = x => { const td = items(x.id, 'todo'), n = td.filter(i => i.done).length, c = conflicts(x).length; return `<li style="--c:${tripCol(x)}"><button class="trip" data-act="trip" data-id="${esc(x.id)}"><span class="tt">${esc(x.title)}</span><strong>${x.start ? tripAway(x) : ''}</strong><span class="gs">${esc([tripWhen(x), x.place, KIND[x.kind]?.[0]].filter(Boolean).join(', '))}</span>${td.length ? bar('t:' + x.id, n / td.length, null, x.title + ' to-dos') + `<span class="gs">${n} of ${plural(td.length, 'to-do')} done</span>` : ''}${c && x.end >= today() ? `<em>${plural(c, 'calendar event')} on these dates</em>` : ''}</button></li>`; };
+  return `<section class="phead"><h1>Trips</h1><button class="btn solid" data-act="editTrip">Plan a trip</button></section>
+  ${up.length ? `<ul class="trips">${up.map(row).join('')}</ul>` : `<p class="empty big">Nothing on the horizon yet. <button class="link" data-act="editTrip">Plan a trip</button></p>`}
+  <section class="cols"><div><h2>Someday</h2>${some.length ? `<ul class="trips small">${some.map(row).join('')}</ul>` : '<p class="empty">Add a trip without dates to keep it here until the time is right.</p>'}</div>${past.length ? `<div><h2>Been there</h2><ul class="trips small">${past.map(row).join('')}</ul></div>` : ''}</section>`;
+}
+const checkList = (t, k, add) => `<ul class="ticklist">${items(t.id, k).map(i => `<li><button class="tick" data-act="titem" data-id="${esc(i.id)}" aria-pressed="${!!i.done}"><i></i><span>${esc(i.title)}</span></button><button class="x" data-act="dropItem" data-id="${esc(i.id)}" aria-label="Remove ${esc(i.title)}">&times;</button></li>`).join('')}</ul>
+  <form class="row" data-form="titem" data-id="${esc(t.id)}" data-kind="${k}"><label class="grow">${add}<input name="title" required maxlength="200" autocomplete="off"></label><button class="btn">Add</button></form>`;
+function viewTrip(t) {
+  const id = esc(t.id), cost = tripCost(t.id), hits = conflicts(t), linked = events().length > 0, books = items(t.id, 'book'), plan = items(t.id, 'day');
+  const days = t.start ? Array.from({ length: Math.min(60, daysBetween(t.start, t.end) + 1) }, (_, i) => addDays(t.start, i)) : [];
+  const line = i => `<li><span>${i.time ? `<b>${esc(clock('0000-00-00T' + i.time))}</b> ` : ''}${esc(i.title)}</span><button class="x" data-act="dropItem" data-id="${esc(i.id)}" aria-label="Remove ${esc(i.title)}">&times;</button></li>`;
+  const stray = plan.filter(i => !days.includes(i.day));
+  return `<div style="--c:${tripCol(t)}"><button class="link back" data-act="trip" data-id="">All trips</button>
+  <section class="triphead"><div><h1>${esc(t.title)}</h1><p class="lead">${esc([tripWhen(t), t.place].filter(Boolean).join(', '))}</p></div>${t.start && tripAway(t) ? `<p class="away">${tripAway(t)}</p>` : ''}
+    <div class="row"><button class="btn" data-act="editTrip" data-id="${id}">Edit trip</button>${t.start ? `<a class="btn" ${newTab} href="${esc(calLink(t.title, t.start, t.end, t.place))}">Add to Google Calendar</a>` : ''}</div></section>
+  ${t.note ? `<p class="why">${esc(t.note)}</p>` : ''}
+  <section class="cols">
+    <div><h2>To do</h2>${checkList(t, 'todo', 'New to-do')}</div>
+    <div><h2>On your calendar</h2>${!t.start ? '<p class="empty">Add dates to see what else is going on.</p>' : !linked ? '<p class="empty">Your calendar is not connected yet. <button class="link" data-act="settings">See how in Settings</button></p>' : hits.length ? `<ul class="plain">${hits.slice(0, 15).map(e => `<li><b>${esc(evWhen(e))}</b> ${esc(e.t)}</li>`).join('')}</ul>${hits.length > 15 ? `<p class="hint">And ${hits.length - 15} more.</p>` : ''}` : '<p class="empty">These dates are clear.</p>'}
+      <h2>Budget</h2><p class="cash"><b>${money(cost)}</b>${t.budget ? ` of ${money(t.budget)}` : ' so far'}</p>${t.budget ? bar('b:' + t.id, clamp(cost / t.budget), null, 'Budget used') + `<p class="hint">${cost > t.budget ? `${money(cost - t.budget)} over budget` : `${money(t.budget - cost)} left`}</p>` : ''}</div>
+    <div><h2>Packing</h2>${checkList(t, 'pack', 'New item')}</div>
+  </section>
+  <section class="cols two-up"><div><h2>Bookings and costs</h2>${books.length ? `<ul class="books">${books.map(b => `<li><button data-act="editBook" data-id="${esc(b.id)}"><span>${esc(b.title)}</span><small>${esc([b.type, b.conf && 'Confirmation ' + b.conf].filter(Boolean).join(', '))}</small><strong>${b.cost ? money(b.cost) : ''}</strong></button></li>`).join('')}</ul>` : '<p class="empty">Flights, stays, tickets, and what they cost.</p>'}<button class="btn" data-act="editBook" data-trip="${id}">Add a booking or cost</button></div>
+  <div><h2>Day by day</h2>${days.length ? `<ol class="daylist">${days.map(d => `<li><h3>${fmtDay(d, { weekday: 'long', month: 'short', day: 'numeric' })}</h3><ul>${plan.filter(i => i.day === d).sort((a, b) => (a.time || '99') < (b.time || '99') ? -1 : 1).map(line).join('')}</ul></li>`).join('')}</ol>${stray.length ? `<h3>Outside your dates</h3><ul>${stray.map(line).join('')}</ul>` : ''}
+    <form class="row" data-form="tday" data-id="${id}"><label class="grow">Plan<input name="title" required maxlength="200" autocomplete="off"></label><label>Day<select name="day">${days.map(d => `<option value="${d}" ${ui.tday === d ? 'selected' : ''}>${fmtDay(d, { weekday: 'short', month: 'short', day: 'numeric' })}</option>`).join('')}</select></label><label>Time (optional)<input name="time" type="time"></label><button class="btn">Add</button></form>` : '<p class="empty">Set the dates and a page for each day appears here.</p>'}</div></section></div>`;
+}
+function tripDialog(id) {
+  const t = find(id) || { kind: 'family' }, s = id ? where(id) : cfg.stores.includes('us') ? 'us' : 'me';
+  dialog(id ? 'Edit trip' : 'Plan a trip', `<form class="form" data-form="trip" data-id="${esc(id || '')}"><label>Trip name<input name="title" value="${esc(t.title)}" required maxlength="120" autocomplete="off"></label>
+    <div class="two"><label>Where<input name="place" value="${esc(t.place)}" maxlength="120" autocomplete="off"></label><label>Who is going<select name="kind">${Object.entries(KIND).map(([k, v]) => `<option value="${k}" ${t.kind === k ? 'selected' : ''}>${v[0]}</option>`).join('')}</select></label></div>
+    <div class="two"><label>First day<input name="start" type="date" value="${esc(t.start)}"></label><label>Last day<input name="end" type="date" value="${esc(t.end)}"></label></div><p class="hint">No dates yet? Leave them blank and it goes under Someday.</p>
+    <div class="two"><label>Budget (optional)<input name="budget" inputmode="decimal" value="${esc(t.budget || '')}" placeholder="$"></label>${cfg.stores.length > 1 ? `<label>Who can see it<select name="store"><option value="us" ${s === 'us' ? 'selected' : ''}>Both of us</option><option value="me" ${s === 'me' ? 'selected' : ''}>Only me</option></select></label>` : ''}</div>
+    <label>Notes<textarea name="note" rows="3">${esc(t.note)}</textarea></label>
+    ${id ? `<button type="button" class="link warn" data-act="delTrip" data-id="${esc(id)}">Delete this trip</button>` : '<label class="check"><input type="checkbox" name="starter" checked> Start me with a to-do and packing list</label>'}<p class="err" role="alert"></p>${save(id ? 'Save trip' : 'Add trip')}</form>`);
+}
+function bookDialog(id, trip) {
+  const b = find(id) || { type: 'Stay', trip };
+  dialog(id ? 'Edit booking' : 'Booking or cost', `<form class="form" data-form="book" data-id="${esc(id || '')}" data-trip="${esc(b.trip)}"><label>What is it?<input name="title" value="${esc(b.title)}" required maxlength="160" autocomplete="off"></label>
+    <div class="three"><label>Type<select name="type">${BOOK.map(x => `<option ${b.type === x ? 'selected' : ''}>${x}</option>`).join('')}</select></label><label>Cost<input name="cost" inputmode="decimal" value="${esc(b.cost || '')}" placeholder="$"></label><label>Confirmation<input name="conf" value="${esc(b.conf)}" maxlength="60" autocomplete="off"></label></div>
+    ${id ? `<button type="button" class="link warn" data-act="dropItem" data-id="${esc(id)}">Delete this</button>` : ''}${save('Save')}</form>`);
+}
+Object.assign(act, {
+  trip: id => { ui.view = 'trips'; ui.trip = id; ui.tday = ''; render(); scrollTo(0, 0); history.replaceState(null, '', '#trips'); },
+  editTrip: id => tripDialog(id), editBook: (id, k, el) => bookDialog(id, el.dataset.trip),
+  titem: id => { const i = find(id); put({ ...i, done: !i.done }); render(); },
+  dropItem: id => { closeDlg(); removeWithUndo(id, 'Item'); },
+  delTrip: id => {
+    const s = where(id), t = find(id), kids = items(id); closeDlg(); ui.trip = '';
+    kids.forEach(k => tomb(s, k.id)); tomb(s, id); render();
+    toast('Trip deleted', () => { [t, ...kids].forEach(r => put(r, s)); render(); });
+  },
+});
+Object.assign(submit, {
+  trip(f, id) {
+    const old = find(id), err = $('.err', f); let a = f.start.value, b = f.end.value; a = a || b; b = b || a;
+    if (b < a) { err.textContent = 'The last day needs to be on or after the first day.'; return; }
+    const from = old && where(id), to = f.store?.value || from || cfg.stores[0], t = { made: Date.now(), ...old, id: old?.id || uid(), t: 'trip', title: f.title.value.trim(), place: f.place.value.trim(), kind: f.kind.value, start: a, end: b, budget: num(f.budget.value), note: f.note.value.trim() };
+    const kids = from && from !== to ? items(id) : [];
+    put(t, to); kids.forEach(k => put(k, to));
+    if (!old && f.starter.checked) { let n = 0; for (const k of ['todo', 'pack']) for (const title of [...STARTER[k].any, ...STARTER[k][t.kind]]) put({ id: uid(), t: 'titem', trip: t.id, k, title, made: Date.now() + n++ }, to); }
+    closeDlg(); act.trip(t.id);
+  },
+  titem(f, id) { const k = f.dataset.kind; put({ id: uid(), t: 'titem', trip: id, k, title: f.title.value.trim(), made: Date.now() }, where(id)); render(); $(`form[data-form="titem"][data-kind="${k}"] input`)?.focus(); },
+  tday(f, id) { ui.tday = f.day.value; put({ id: uid(), t: 'titem', trip: id, k: 'day', title: f.title.value.trim(), day: f.day.value, time: f.time.value, made: Date.now() }, where(id)); render(); $('form[data-form="tday"] input')?.focus(); },
+  book(f, id) { const old = find(id), trip = old?.trip || f.dataset.trip; put({ made: Date.now(), ...old, id: old?.id || uid(), t: 'titem', trip, k: 'book', title: f.title.value.trim(), type: f.type.value, cost: num(f.cost.value), conf: f.conf.value.trim() }, where(trip)); closeDlg(); render(); },
+});
+
 /* ---------- events ---------- */
 document.addEventListener('click', e => { const el = e.target.closest('[data-act]'); if (el && !el.disabled) act[el.dataset.act]?.(el.dataset.id || '', el.dataset.k, el); });
 document.addEventListener('submit', e => { const f = e.target; if (!f.dataset.form) return; e.preventDefault(); const t = f.elements.title || f.elements.name; if (t && t.value !== undefined && !t.value.trim()) { t.value = ''; t.reportValidity(); return; } submit[f.dataset.form](f.elements && proxyForm(f), f.dataset.id || '', e.submitter); });
@@ -746,7 +878,7 @@ function light() { const h = new Date().getHours(); document.documentElement.dat
 
 /* ---------- start ---------- */
 light();
-const saved = ls.get('cfg');
+const saved = ls.get('cfg'); cal = ls.get('cal') || cal; cal.at = 0;
 if (saved?.mode) { cfg = { ...cfg, ...saved }; for (const s of ['me', 'us']) store[s] = new Map((ls.get(s) || []).map(r => [r.id, r])); }
 const at = location.hash.slice(1); if (NAV.some(n => n[0] === at)) ui.view = at;
 render(); queueQuiet();
